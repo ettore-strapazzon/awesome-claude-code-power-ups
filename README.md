@@ -177,6 +177,7 @@ Not listed: the half-dozen 200–600-star "OWASP skill" repos that circulate in 
 | [blader/humanizer](https://github.com/blader/humanizer) | skill · phrase "humanize this" | Strips the tells of AI-written prose (em-dash chains, triads, mirrored sentences). Single markdown file. MIT. | 71k | **4** |
 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | skill · `/linkedin-post` `/linkedin-comment` `/linkedin-profile` `/linkedin-week` | Twelve LinkedIn skills with a built-in humanizer pass. Drafts only; it never posts. MIT. | 6k | **4** |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | skill · auto + `/cro` `/seo-audit` `/pricing-strategy` | ~40 marketing playbooks from a CRO agency founder. Advisory, well-structured; README funnels to his agency and two paid sponsors. Install with `-a claude-code`. MIT. | 53k | 3.5 |
+| [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | plugin · auto + slash | Audits pages for search. Checks schema and shows public signals for AI search. MIT. | <1k | 3.5 |
 
 ## Diagrams, video & media
 
