@@ -158,6 +158,7 @@ Not listed: the half-dozen 200–600-star "OWASP skill" repos that circulate in 
 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | plugin · `/understand` `/understand-dashboard` | Interactive knowledge graph of a repo with a local dashboard and Q&A. Better teaching output than graphify, but the first run is token-heavy — try it on a small repo. MIT. | 93k | **4** |
 | [Manavarya09/cost-guardian](https://github.com/Manavarya09/cost-guardian) | plugin · auto | Local per-session cost dashboard, no telemetry. Small and unaudited. MIT. | <100 | 3 |
 | [JuliusBrussee/caveman](https://github.com/juliusbrussee/caveman) | skill (+ optional proxy) | Terse-output skill is harmless and free. The proxy mode is a local MITM on agent traffic under BSL-1.1 with telemetry on by default — skill only. | 107k | 3 |
+| [ReMynd](https://github.com/move37-com/remynd-mcp) | Productivity | Local photographic memory for your Mac and your AI agents. | - | - |
 
 ## Decision-making & research
 
